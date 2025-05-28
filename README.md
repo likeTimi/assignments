@@ -1,8 +1,8 @@
-[![Build Status](https://travis-ci.com/DieTechniker/DiGA-API-FHIR-Adapter.svg?branch=main)](https://travis-ci.com/DieTechniker/DiGA-API-FHIR-Adapter)
+[![Build Status](https://travis-ci.com/DieTechniker/memory.svg?branch=main)](https://travis-ci.com/DieTechniker/memory)
 
 *english version below*
 
-# Parser für DiGA-API des BfArM
+# memory
 
 Dieses Repository beinhaltet ein einfaches Java-Programm, das aus bestimmten FHIR-XML-Dateien des BfArM Informationen zu den DiGA-Verordnungseinheiten parst und diese als flache Liste ausgibt. 
 
@@ -19,7 +19,7 @@ mvn install
 Im Projektverzeichnis kann nach dem Build folgender Befehl ausgeführt werden:
 
 ```bash
-$  java -jar target/diga-api-fhir-adapter.jar -in <input-dir> [-out <output-file>]
+$  java -jar target/memory.jar -in <input-dir> [-out <output-file>]
 ```
 
 Im input-dir müssen alle hier genannten Dateien als JSON-Files vorliegen: 
@@ -34,7 +34,7 @@ Die Ressourcen müssen extern beim BfArM über einen REST-Service angeforert wer
 Usage:
 
 ```bash
-usage: java -jar diga-api-fhir-adapter.jar [options]
+usage: java -jar memory.jar [options]
  -h,--help                  prints the help
  -in,--input-dir <arg>      directory with FHIR json-input files 
  -out,--output-file <arg>   output file for combined json data,
@@ -80,7 +80,7 @@ Die Ressourcen müssen extern beim BfArM über einen REST-Service angeforert wer
 Usage:
 
 ```bash
-usage: java -jar diga-api-fhir-adapter.jar [options]
+usage: java -jar memory.jar [options]
  -h,--help                  prints the help
  -in,--input-dir <arg>      directory with FHIR json-input files 
  -out,--output-file <arg>   output file for combined json data,
