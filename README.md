@@ -2,7 +2,7 @@
 
 *english version below*
 
-# memory
+# studious
 
 Dieses Repository beinhaltet ein einfaches Java-Programm, das aus bestimmten FHIR-XML-Dateien des BfArM Informationen zu den DiGA-Verordnungseinheiten parst und diese als flache Liste ausgibt. 
 
